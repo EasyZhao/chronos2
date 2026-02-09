@@ -1,0 +1,7 @@
+{
+  "name": "Copy of Chronos Journal",
+  "description": "An AI-powered journal with voice interaction and visual schedules for daily, weekly, and monthly activity tracking.",
+  "requestFramePermissions": [
+    "microphone"
+  ]
+}
